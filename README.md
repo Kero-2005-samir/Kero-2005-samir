@@ -21,7 +21,7 @@
 
 <!-- Project 2 -->
 <div style="border: 1px solid #333; border-radius: 10px; padding: 10px; width: 300px;">
-  <img src="https://kero-2005-samir.github.io/Go-cheap-project/assets/screenshot.png" alt="Go Cheap Project" style="width: 100%; border-radius: 10px;">
+  <img src="https://github.com/Kero-2005-samir/Go-cheap-project/blob/main/assets/screenshot.png" alt="Go Cheap Project" style="width: 100%; border-radius: 10px;">
   <h3>Go Cheap Project</h3>
   <a href="https://kero-2005-samir.github.io/Go-cheap-project/" target="_blank">🔗 View Live</a>
 </div>
